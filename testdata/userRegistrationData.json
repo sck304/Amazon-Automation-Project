@@ -1,0 +1,12 @@
+{
+    "mobileNumber":"+919999999998",
+    "wrongMobileNumber":"+9199999999",
+    "userFullName":"Yash Shah",
+    "mobileNumberCountryCode":"IN +91",
+    "userRegistrationPassword":"Test@1234",
+    "userRegistrationWrongPassword":"Test@658",
+    "whatsAppOtp":"224541",
+    "smsOtp":"045633",
+    "productCategory":"mobile phones",
+    "numberOfProducts":"4"
+}
